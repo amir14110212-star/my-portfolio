@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معرفی من</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Tahoma', sans-serif;
+      background: linear-gradient(135deg, #1a1a1a, #2e2e2e);
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 10px 0 0 0;
+      color: #00c3ff;
+    }
+    header p {
+      font-size: 1rem;
+      margin-top: 10px;
+      color: #ccc;
+    }
+    .profile-pic {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #00c3ff;
+      margin-top: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+    }
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: #00c3ff;
+    }
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card {
+      background: #222;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card h3 {
+      color: #00c3ff;
+      margin-bottom: 10px;
+    }
+    footer {
+      padding: 20px 10px;
+      background: #111;
+      margin-top: 30px;
+      font-size: 0.8rem;
+      color: #aaa;
+    }
+    a {
+      color: #00c3ff;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    /* 📱 تنظیمات موبایل */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      header p {
+        font-size: 0.9rem;
+      }
+      .profile-pic {
+        width: 110px;
+        height: 110px;
+      }
+      section {
+        padding: 20px 15px;
+      }
+      h2 {
+        font-size: 1.2rem;
+      }
+      .skills {
+        grid-template-columns: 1fr; /* تک‌ستونه در موبایل */
+      }
+      .card {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="profile.jpg" alt="عکس پروفایل امیر" class="profile-pic">
+    <h1>سلام، من امیر هستم</h1>
+    <p>گرافیست | برنامه‌نویس | طراح وب</p>
+  </header>
+
+  <section>
+    <h2>درباره من</h2>
+    <p>من عاشق دنیای طراحی و کدنویسی هستم. سعی می‌کنم ترکیبی از خلاقیت و تکنولوژی رو برای ساخت تجربه‌های جذاب به کار بگیرم.</p>
+  </section>
+
+  <section>
+    <h2>مهارت‌ها</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>گرافیک</h3>
+        <p>طراحی لوگو، پوستر، رابط کاربری (UI) و طراحی تبلیغات دیجیتال با ابزارهایی مثل Photoshop و Illustrator.</p>
+      </div>
+      <div class="card">
+        <h3>برنامه‌نویسی</h3>
+        <p>تسلط به HTML, CSS, JavaScript و تجربه کار با Python و C++ برای پروژه‌های مختلف.</p>
+      </div>
+      <div class="card">
+        <h3>طراحی وب</h3>
+        <p>ساخت وب‌سایت‌های مدرن، ریسپانسیو و کاربرپسند با استفاده از React، TailwindCSS و WordPress.</p>
+      </div>
+      <div class="card">
+        <h3>توسعه شخصی</h3>
+        <p>یادگیری مداوم، تمرکز بر جزئیات، و علاقه‌مند به حل مسائل پیچیده و چالش‌های خلاقانه.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>ارتباط با من</h2>
+    <p>ایمیل: <a href="mailto:amir@example.com">amir@example.com</a></p>
+    <p>شبکه‌های اجتماعی: <a href="#">اینستاگرام</a> | <a href="#">لینکدین</a> | <a href="#">گیت‌هاب</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 طراحی و توسعه توسط امیر</p>
+  </footer>
+</body>
+</html>
